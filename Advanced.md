@@ -8,12 +8,6 @@ It mainly deals with programming, and other advanced concepts not seen or access
 # Requirements
 Put this at the top of your NodeJS file if running in Node.
 
-## Information
-Users are authenticated via a PHPSESSID cookie, which is given every login or registration.  
-Every API request can be authenticated using the PHPSESSID cookie.
-
-**Socket connections MUST be authenticated with the PHPSESSID cookie**
-
 ```js
 const fetch = (...args) => import('node-fetch').then(({default: fetch}) => fetch(...args)); // Top of file
 
@@ -52,6 +46,12 @@ const cookie = (cookies) => {
 
 let SessionID = "";
 ```
+
+## Information
+Users are authenticated via a PHPSESSID cookie, which is given every login or registration.  
+Every API request can be authenticated using the PHPSESSID cookie.
+
+**Socket connections MUST be authenticated with the PHPSESSID cookie**
 
 ## Registration
 
