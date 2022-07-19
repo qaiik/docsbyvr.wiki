@@ -15,7 +15,7 @@ const headers = {
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;text/plain;q=0.9",
             "Sec-Fetch-User": "?1",
             "Sec-Ch-Ua": '".Not/A)Brand";v="99", "Google Chrome";v="83", "Chromium";v="83"',
-            "Sec-Ch-Ua-Platform: '"Windows"',
+            "Sec-Ch-Ua-Platform": '"Windows"',
             "Sec-Ch-Ua-Arch": '"x86"',
             "Sec-Ch-Ua-Full-Version": "83.0.4103.116",
             "Sec-Ch-Ua-Mobile": "?0",
